@@ -1,0 +1,46 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Background circle for the icon -->
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M54,54m-44,0a44,44 0,1 1,88 0a44,44 0,1 1,-88 0" />
+
+    <!-- Open Book Left Page -->
+    <path
+        android:fillColor="#F1F5F9"
+        android:pathData="M54,78 C46,70 34,70 24,74 L24,34 C34,30 46,30 54,38 Z" />
+
+    <!-- Open Book Right Page -->
+    <path
+        android:fillColor="#E2E8F0"
+        android:pathData="M54,78 C62,70 74,70 84,74 L84,34 C74,30 62,30 54,38 Z" />
+
+    <!-- Pages borders and center bookmark/spine -->
+    <path
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="2"
+        android:pathData="M54,38 L54,78" />
+
+    <!-- Left page lines -->
+    <path
+        android:strokeColor="#94A3B8"
+        android:strokeWidth="1.5"
+        android:pathData="M28,42 L48,42 M28,48 L48,48 M28,54 L44,54" />
+
+    <!-- Right page lines -->
+    <path
+        android:strokeColor="#94A3B8"
+        android:strokeWidth="1.5"
+        android:pathData="M60,42 L80,42 M60,48 L80,48 M60,54 L76,54" />
+
+    <!-- Smart Glasses on the book to look "smart" -->
+    <path
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="1.5"
+        android:pathData="M40,54m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0 M68,54m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0 M44,54 L64,54" />
+
+</vector>

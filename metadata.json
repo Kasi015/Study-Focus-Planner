@@ -1,0 +1,6 @@
+{
+  "name": "Study Focus & Planner",
+  "description": "A minimalist study assistant with focus timers, schedule planners, tasks, social resource sharing, and XP gamification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
